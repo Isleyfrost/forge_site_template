@@ -1,0 +1,36 @@
+
+<section class="hero">
+
+  <video
+    autoplay
+    muted
+    loop
+    playsinline>
+
+    <source
+      [src]="config.branding.heroVideo"
+      type="video/mp4">
+
+  </video>
+
+  <div class="hero-overlay">
+
+    <div class="hero-content">
+
+      <h1 class="display-3 fw-bold">
+        {{ config.business.name }}
+      </h1>
+
+      <p class="lead">
+        {{ config.business.slogan }}
+      </p>
+
+      <button class="btn btn-primary btn-lg">
+        Reserve Table
+      </button>
+
+    </div>
+
+  </div>
+
+</section>
