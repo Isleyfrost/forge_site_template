@@ -1,7 +1,6 @@
-
 .hero {
   position: relative;
-  min-height: 100vh;
+  min-height: 75vh;
   overflow: hidden;
 }
 
@@ -24,11 +23,74 @@
   justify-content: center;
   align-items: center;
 
-  background: rgba(0, 0, 0, .5);
+  background: rgba(0, 0, 0, 0.5);
 }
 
 .hero-content {
   color: white;
   text-align: center;
   padding: 1rem;
+}
+
+.section-tag {
+  color: var(--primary);
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-top: 1rem;
+}
+
+.section-subtitle {
+  color: #6c757d;
+}
+
+.dish-card {
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.dish-card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+.story-section {
+  background: #f8f9fa;
+}
+
+.testimonial-card {
+  padding: 2rem;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  height: 100%;
+}
+
+.social-image {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.cta-section {
+  padding: 5rem 0;
+}
+
+.cta-card {
+  text-align: center;
+  padding: 3rem 1rem;
+  border-radius: 20px;
+  background: var(--primary);
+  color: white;
+}
+
+@media (min-width: 768px) {
+  .section-title {
+    font-size: 3rem;
+  }
 }

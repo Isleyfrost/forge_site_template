@@ -1,12 +1,9 @@
 {
   "printWidth": 100,
+  "tabWidth": 2,
+  "tabs": false,
   "singleQuote": true,
-  "overrides": [
-    {
-      "files": "*.html",
-      "options": {
-        "parser": "angular"
-      }
-    }
-  ]
+  "semicolon": true,
+  "quoteProps": "preserve",
+  "bracketSpacing": true
 }

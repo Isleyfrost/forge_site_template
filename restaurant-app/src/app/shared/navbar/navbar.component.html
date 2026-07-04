@@ -1,50 +1,27 @@
-
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
   <div class="container">
-
     <a class="navbar-brand" routerLink="/">
       {{ config.business.name }}
     </a>
 
-    <button
-      class="navbar-toggler"
-      type="button"
-      data-bs-toggle="collapse"
-      data-bs-target="#nav">
-
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
       <span class="navbar-toggler-icon"></span>
-
     </button>
 
-    <div
-      class="collapse navbar-collapse"
-      id="nav">
-
+    <div class="collapse navbar-collapse" id="nav">
       <ul class="navbar-nav ms-auto">
-
         @if (config.features.aboutPage) {
           <li class="nav-item">
-            <a
-              routerLink="/about"
-              class="nav-link">
-              About
-            </a>
+            <a routerLink="/about" class="nav-link"> About </a>
           </li>
         }
 
         @if (config.features.contactPage) {
           <li class="nav-item">
-            <a
-              routerLink="/contact"
-              class="nav-link">
-              Contact
-            </a>
+            <a routerLink="/contact" class="nav-link"> Contact </a>
           </li>
         }
-
       </ul>
-
     </div>
-
   </div>
 </nav>

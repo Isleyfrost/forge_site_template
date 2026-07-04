@@ -1,22 +1,8 @@
-
 <section class="hero">
-
-  <video
-    autoplay
-    muted
-    loop
-    playsinline>
-
-    <source
-      [src]="config.branding.heroVideo"
-      type="video/mp4">
-
-  </video>
+  <video autoplay muted loop playsinline src="/assets/videos/Sushi_video_template.mp4"></video>
 
   <div class="hero-overlay">
-
     <div class="hero-content">
-
       <h1 class="display-3 fw-bold">
         {{ config.business.name }}
       </h1>
@@ -25,12 +11,151 @@
         {{ config.business.slogan }}
       </p>
 
-      <button class="btn btn-primary btn-lg">
-        Reserve Table
-      </button>
+      <button class="btn btn-primary btn-lg">Order Now</button>
+    </div>
+  </div>
+</section>
 
+<section class="featured-dishes py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-tag"> OUR SPECIALITIES </span>
+
+      <h2 class="section-title">Popular Dishes</h2>
+
+      <p class="section-subtitle">Fresh ingredients. Crafted daily.</p>
     </div>
 
-  </div>
+    <div class="row g-4">
+      <div class="col-12 col-md-4">
+        <div class="card dish-card">
+<!--          1996346565-e3dbc646d9a9?w=800" class="card-img-top" alt="Pasta">-->
 
+          <div class="card-body">
+            <h5>Pasta Carbonara</h5>
+
+            <p>Rich creamy pasta with authentic Italian flavours.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <div class="card dish-card">
+<!--          https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800-->
+
+          <div class="card-body">
+            <h5>Wood Fired Pizza</h5>
+
+            <p>Handmade dough with fresh toppings.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <div class="card dish-card">
+<!--          8985545062-69928b1d9587?w=800" class="card-img-top" alt="Dessert">-->
+
+          <div class="card-body">
+            <h5>Tiramisu</h5>
+
+            <p>Traditional dessert made fresh every day.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="story-section">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-12 col-lg-6 mb-4 mb-lg-0">
+<!--        6-52f8b828add9?w=1200" class="img-fluid rounded-4" alt="Restaurant">-->
+      </div>
+
+      <div class="col-12 col-lg-6">
+        <span class="section-tag"> OUR STORY </span>
+
+        <h2>Passion for Great Food</h2>
+
+        <p>
+          We create unforgettable dining experiences using locally sourced ingredients and
+          traditional recipes.
+        </p>
+
+        <button class="btn btn-primary">Learn More</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="social-proof">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2>What Our Guests Say</h2>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-12 col-md-4">
+        <div class="testimonial-card">
+          <p>"The best dining experience we've had in years."</p>
+
+          <strong>★★★★★</strong>
+
+          <div>Sarah M.</div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <div class="testimonial-card">
+          <p>"Exceptional food and incredible atmosphere."</p>
+
+          <strong>★★★★★</strong>
+
+          <div>John P.</div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <div class="testimonial-card">
+          <p>"Amazing service and fantastic dishes."</p>
+
+          <strong>★★★★★</strong>
+
+          <div>Emma R.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="social-media">
+  <div class="container">
+    <div class="text-center mb-4">
+      <span class="section-tag"> FOLLOW US </span>
+
+      <h2>@BellaVista</h2>
+    </div>
+
+    <div class="row g-3">
+      <div class="col-6 col-md-3">https://picsum.photos/400?1</div>
+
+      <div class="col-6 col-md-3">um.photos/400?2" alt=""></div>
+
+      <div class="col-6 col-md-3">https://picsum.photos/400?3" alt=""></div>
+
+      <div class="col-6 col-md-3">https://picsum.photos/400?4</div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-card">
+      <h2>Ready For An Amazing Meal?</h2>
+
+      <p>Reserve your table and enjoy an unforgettable experience.</p>
+      <button class="btn btn-primary btn-lg">Book Now</button>
+    </div>
+  </div>
 </section>

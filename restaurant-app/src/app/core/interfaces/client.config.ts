@@ -1,7 +1,7 @@
 export const CLIENT_CONFIG = {
   business: {
-    name: 'Bella Vista',
-    slogan: 'Authentic Italian Cuisine',
+    name: 'Welcome to Sushibox',
+    slogan: 'Authentic Japanese Cuisine',
     email: 'info@bellavista.com',
     phone: '+44 1234 567890',
     address: '123 Main Street',
@@ -9,7 +9,7 @@ export const CLIENT_CONFIG = {
 
   branding: {
     logo: 'assets/images/logo.png',
-    heroVideo: 'assets/videos/restaurant-hero.mp4',
+    heroVideo: '/assets/videos/Sushi_video_template.mp4',
 
     colors: {
       primary: '#b22222',
